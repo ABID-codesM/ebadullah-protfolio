@@ -34,6 +34,8 @@ const VisitorDetails = ({ visitor, details, loading = false, onClose }) => {
   const DeviceIcon =
     deviceIcons[visitorData.device_type?.toLowerCase()] || Globe;
 
+  console.log(visitor);
+
   return (
     <div className="visitor-details-overlay" onClick={onClose}>
       <aside
@@ -96,25 +98,25 @@ const VisitorDetails = ({ visitor, details, loading = false, onClose }) => {
           <div className="visitor-details-info-row">
             <DeviceIcon size={18} />
             <span>Device</span>
-            <strong>{visitorData.device_type || "Unknown"}</strong>
+            <strong>{visitor.last_device || "Unknown"}</strong>
           </div>
-
+          {console.log(visitorData)}
           <div className="visitor-details-info-row">
             <Globe size={18} />
             <span>Browser</span>
-            <strong>{visitorData.browser || "Unknown"}</strong>
+            <strong>{visitor.last_browser || "Unknown"}</strong>
           </div>
 
           <div className="visitor-details-info-row">
             <Monitor size={18} />
             <span>Operating System</span>
-            <strong>{visitorData.os || "Unknown"}</strong>
+            <strong>{visitor.last_os || "Unknown"}</strong>
           </div>
 
           <div className="visitor-details-info-row">
             <MapPin size={18} />
             <span>Country</span>
-            <strong>{visitorData.country || "Unknown"}</strong>
+            <strong>{visitor.last_country || "Unknown"}</strong>
           </div>
         </section>
 

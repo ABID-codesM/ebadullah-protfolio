@@ -22,6 +22,8 @@
       transparent 34%
     ),
     linear-gradient(180deg, #0a0e18 0%, #0b111d 52%, #0a0e18 100%);
+  /*modren background*/
+  background: transparent;
 }
 
 .projects-section::before {
